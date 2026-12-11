@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothes - Zikel Kiddies</title>
+    <link rel="shortcut icon" href="assets/zikel-logo-transparent.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav>
+        <div><img src="assets/zikel-logo-transparent-minimize.png" alt="Zikel Kiddies Logo" width="150px"></div>
+        <input type="text" id="searchInput" placeholder="Search for products...">
+        <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#shop">Shop</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div id="cartBox">
+            <button id="cartButton">Cart (<span id="cartCount">0</span>)</button>
+        </div>
+    </nav>
+
+        <!-- Modal for Cart -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <p>Total Price: <span id="totalPrice">$0</span></p>
+            <button id="checkoutButton">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Clothes Section -->
+    <section id="clothes" style="margin-top: 30px;">
+        <h2 style="margin-top: 120px;">Clothes</h2>
+        <!-- Rows of Products -->
+        <div class="category">
+            <div class="row">
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 1">
+                    <h3>Product 1</h3>
+                    <p>₦20</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 2">
+                    <h3>Product 2</h3>
+                    <p>Price: $30</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 3">
+                    <h3>Product 3</h3>
+                    <p>Price: $25</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 4">
+                    <h3>Product 4</h3>
+                    <p>Price: $35</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 5">
+                    <h3>Product 5</h3>
+                    <p>Price: $40</p>
+                    <button>Add to Cart</button>
+                </div>
+            
+            
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 6">
+                    <h3>Product 6</h3>
+                    <p>Price: $20</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 7">
+                    <h3>Product 7</h3>
+                    <p>Price: $30</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://placehold.co/200x200" alt="Product 8">
+                    <h3>Product 8</h3>
+                    <p>Price: $25</p>
+                    <button>Add to Cart</button>
+
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>           

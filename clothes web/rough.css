@@ -1,0 +1,59 @@
+section {
+    /* padding: 20px; */
+    text-align: center;
+}
+
+/* #shop {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+} */
+
+.product {
+    border: 1px solid #ccc;
+    padding: 10px;
+    /* margin: 10px;
+    width: 200px; */
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Other styles remain unchanged */
+
+/* Category Section styles */
+.category {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.see-more {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.see-more button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.see-more button:hover {
+    background-color: #2980b9;
+}

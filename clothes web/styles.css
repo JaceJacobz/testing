@@ -1,0 +1,750 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Preloader styles */
+#preloader {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: white;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loader {
+    border: 16px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 16px solid #3498db;
+    width: 120px;
+    height: 120px;
+    -webkit-animation: spin 2s linear infinite; /* Safari */
+    animation: spin 2s linear infinite;
+}
+
+/* Safari */
+@-webkit-keyframes spin {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+/* Form Styles */
+#formcontainer{
+    background-color: #ffffff;
+    width: 300px;
+    height: 400px;
+    position: relative;
+    text-align: center;
+    padding: 20px 0;
+    margin: auto;
+    /* box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.1); */
+    overflow: hidden;
+    border: 1px solid #ff9900;
+}
+#formcontainer span{
+    font-weight: bold;
+    padding: 0 10px;
+    color: #555;
+    cursor: pointer;
+    width: 100px;
+    display: inline-block;
+}
+#LoginForm{
+    left: -600px;
+}
+#SignupForm{
+    left: 0;
+}
+form a{
+    font-size: 12px;
+}
+#form-indicator{
+    display: inline-block;
+}
+#formcontainer form{
+    width: 300px;
+    padding: 0 20px;
+    position: absolute;
+    top: 130px;
+    transition: transform 1s;
+}
+/* form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+} */
+
+#finp{
+    width: 100%;
+    height: 30px;
+    margin: 10px 0;
+    padding: 0 10px;
+    border: 1px solid #ccc;
+}
+form .btn{
+    width: 100%;
+    color: #ffffff;
+    background-color: #ff9900;
+    border: none;
+    padding: 10px ;
+}
+form .btn:hover{
+    background-color: #ff8c00;
+}
+form .btn:active{
+    background-color: #ffa07a;
+}
+#indicator{
+    width: 100px;
+    border: none;
+    background-color: #ff523b;
+    height: 3px;
+    margin-top: 8px;
+    transform: translateX(100px);
+    transition: transform 1s;
+}
+
+/* Navbar styles */
+/* Navbar Styles */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    position: fixed;
+    top: 0; /* Start with navbar visible */
+    width: 100%;
+    transition: top 0.3s;
+    z-index: 1000;
+}
+
+/* Add spacing to account for fixed navbar */
+body {
+    margin-top: 70px; /* Same height as the navbar */
+}
+
+
+nav img {
+    width: 150px;
+    transition: width 0.3s ease-in-out;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 10px;
+    font-size: 18px;
+}
+
+
+/* Hover effect for nav links */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease; /* Smooth transition for hover */
+}
+
+nav ul li a:hover {
+    color: #f39c12; /* Change to your preferred hover color */
+    transform: scale(1.1); /* Slightly enlarge the link on hover */
+}
+
+
+#searchInput {
+    flex-grow: 2;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Dropdown menu styles */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dropbtn:hover {
+    background-color: #3498db;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown:hover .dropbtn {
+    background-color: #2980b9;
+}
+
+
+/* Cart Box */
+#cartBox {
+    position: relative;
+}
+
+#cartButton {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#cartButton:hover {
+    background-color: #2980b9;
+}
+
+
+
+/* Cart Modal */
+#cartModal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black background */
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto; /* Allows scrolling if content exceeds screen */
+}
+
+/* Modal Content */
+.modal-content {
+    background: #1a1a1a; /* Dark gray background for modal content */
+    color: white; /* White text for contrast */
+    border-radius: 10px;
+    padding: 20px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+    transform: translateY(-50px); /* Start slightly above */
+    opacity: 0; /* Initially hidden */
+    transition: all 0.4s ease; /* Smooth animation for opening */
+}
+
+#cartModal.show .modal-content {
+    transform: translateY(0); /* Slide into place */
+    opacity: 1; /* Fully visible */
+}
+
+/* Modal Header */
+.modal-content h2 {
+    margin: 0 0 20px;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+}
+
+/* Cart Items */
+#cartItems {
+    margin-bottom: 20px;
+    max-height: 300px; /* Limit cart items height */
+    overflow-y: auto; /* Scroll if items exceed height */
+    scrollbar-width: thin;
+    scrollbar-color: #555 #1a1a1a;
+}
+
+#cartItems div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+#cartItems div:last-child {
+    border-bottom: none;
+}
+
+/* Buttons */
+.modal-content button {
+    background: #ff5722; /* Bright orange button for contrast */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.modal-content button:hover {
+    background: #e64a19; /* Darker orange on hover */
+}
+
+#checkoutButton {
+    width: 100%; /* Full width checkout button */
+    font-size: 1.1rem;
+    margin-top: 15px;
+}
+
+/* Close Button */
+.modal-content .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.modal-content .close:hover {
+    color: #ff4d4d; /* Red hover effect */
+}
+
+/* Scrollbar Styling for Cart Items */
+#cartItems::-webkit-scrollbar {
+    width: 6px;
+}
+#cartItems::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+#cartItems::-webkit-scrollbar-thumb {
+    background-color: #555;
+    border-radius: 10px;
+}
+
+/* Modal */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: white;
+    color: black;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 50%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content .close {
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    color: red;
+}
+
+.modal-content .close:hover {
+    color: darkred;
+}
+
+
+/* Shop categories */
+.category {
+    margin-bottom: 30px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    width: calc(20% - 20px); /* Adjusted for 5 items in one row */
+    box-sizing: border-box;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+}
+
+/* Image Modal */
+/* Image Modal */
+.image-modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Dark background overlay */
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Prevent scrollbars */
+}
+
+.image-modal img {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transform: scale(0.5); /* Start small */
+    opacity: 0; /* Start invisible */
+    transition: transform 0.5s ease, opacity 0.5s ease; /* Smooth animation */
+}
+
+.image-modal.show img {
+    transform: scale(1); /* Full size */
+    opacity: 1; /* Fully visible */
+}
+
+.close-preview {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-preview:hover {
+    color: #ff4d4d; /* Highlight close button on hover */
+}
+
+
+
+.see-more {
+    width: 100%;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.see-more button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.see-more button:hover {
+    background-color: #2980b9;
+}
+
+/* Media Queries for Responsive Design */
+
+/* menu for smartphones */
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    width: 25px;
+    background-color: white;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Tablets and below */
+@media (max-width: 1024px) {
+    body{
+        margin-top: 59px;
+    }
+    .product {
+        width: calc(25% - 20px); /* Adjusted for 4 items in one row */
+    }
+    .product img {
+        width: 80%; /* Scale down image */
+    }
+    .product h3 {
+        font-size: 16px; /* Scale down font size */
+    }
+    .product p {
+        font-size: 14px; /* Scale down font size */
+    }
+    nav img {
+        width: 120px; /* Scale down logo */
+    }
+    nav {
+        padding: 10px;
+    }
+
+    nav ul {
+        font-size: 19px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul li {
+        text-align: center;
+    }
+    #searchInput {
+        width: 50%; /* Adjust search bar width */
+    }
+    .modal-content {
+        padding: 18px;
+        font-size: 1rem; /* Slightly smaller font size */
+        max-width: 90%; /* Adjust width to fit screen */
+    }
+
+    .modal-content h2 {
+        font-size: 1.5rem; /* Reduce header size */
+    }
+
+    #cartItems div {
+        font-size: 0.95rem; /* Smaller font size for cart items */
+        padding: 8px;
+    }
+
+    .modal-content button {
+        padding: 8px 12px; /* Adjust button size */
+        font-size: 1rem;
+    }
+    nav input {
+        display: none; /* Hide search bar on smaller screens */
+    }
+
+    nav .nav-links {
+        display: none; /* Hide the navigation links initially */
+        flex-direction: column; /* Stack links vertically */
+        gap: 10px;
+        position: absolute;
+        top: 60px; /* Adjust to sit below the header */
+        right: 20px;
+        background-color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    nav .nav-links.show {
+        display: flex; /* Show navigation when hamburger is clicked */
+    }
+
+    .hamburger {
+        display: flex; /* Display hamburger icon */
+    }
+}
+
+/* Smartphones and below */
+@media (max-width: 768px) {
+    body{
+        margin-top: 47px;
+    }
+    .product {
+        width: calc(33.33% - 20px); /* Adjusted for 3 items in one row */
+    }
+    .product img {
+        width: 70%; /* Scale down image */
+    }
+    .product h3 {
+        font-size: 14px; /* Scale down font size */
+    }
+    .product p {
+        font-size: 12px; /* Scale down font size */
+    }
+    nav img {
+        width: 100px; /* Scale down logo */
+    }
+    nav ul li {
+        font-size: 16px; /* Scale down font size */
+    }
+    nav {
+        padding: 10px;
+    }
+
+    nav .logo img {
+        max-width: 120px; /* Scale down logo */
+    }
+
+    nav #cartBox {
+        margin-left: 10px;
+    }
+
+    #cartButton {
+        padding: 8px 12px; /* Adjust button size */
+        font-size: 0.9rem;
+    }
+    .see-more {
+        text-align: center; /* Center the "See More" button */
+    }
+    #searchInput {
+        width: 70%; /* Adjust search bar width */
+    }
+    .modal-content {
+        padding: 15px;
+        font-size: 0.9rem;
+        max-width: 85%; /* Further reduce width */
+    }
+
+    .modal-content h2 {
+        font-size: 1.3rem; /* Reduce header size */
+    }
+
+    #cartItems div {
+        font-size: 0.85rem; /* Smaller font size for cart items */
+        padding: 6px;
+    }
+
+    .modal-content button {
+        padding: 6px 10px; /* Smaller buttons */
+        font-size: 0.9rem;
+    }
+
+    #checkoutButton {
+        font-size: 1rem;
+        padding: 10px; /* Adjust padding for checkout button */
+    }
+
+    .modal-content .close {
+        font-size: 24px; /* Smaller close button */
+    }
+    
+}
+
+/* Smaller smartphones */
+@media (max-width: 480px) {
+    body{
+        margin-top: 37px;
+    }
+    .product {
+        width: calc(50% - 20px); /* Adjusted for 2 items in one row */
+    }
+    .product img {
+        width: 60%; /* Scale down image */
+    }
+    .product h3 {
+        font-size: 12px; /* Scale down font size */
+    }
+    .product p {
+        font-size: 10px; /* Scale down font size */
+    }
+    nav {
+        padding: 5px;
+    }
+
+    nav ul {
+        gap: 5px;
+    }
+
+    nav ul li a {
+        font-size: 14px; /* Reduce font size for links */
+    }
+    nav img {
+        width: 80px; /* Scale down logo */
+    }
+    nav ul li {
+        margin: 5px 0;
+        font-size: 12px; /* Scale down font size */
+    }
+    
+    .see-more {
+        text-align: center; /* Center the "See More" button */
+    }
+    #searchInput {
+        width: 90%; /* Adjust search bar width */
+        margin: 10px 0; /* Add margin for spacing */
+    }
+    .modal-content {
+        padding: 10px;
+        font-size: 0.8rem; /* Smaller font size */
+        max-width: 90%;
+    }
+
+    .modal-content h2 {
+        font-size: 1.1rem; /* Further reduce header size */
+    }
+
+    #cartItems div {
+        font-size: 0.75rem; /* Smaller font size for cart items */
+        padding: 5px;
+    }
+    #cartBox button {
+        font-size: 12px; /* Reduce button font size */
+        padding: 5px 10px; /* Adjust button padding */
+    }
+
+    .modal-content button {
+        padding: 5px 8px; /* Smaller buttons */
+        font-size: 0.8rem;
+    }
+
+    #checkoutButton {
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+
+    .modal-content .close {
+        font-size: 20px; /* Smaller close button */
+    }
+    
+}
